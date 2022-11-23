@@ -2,7 +2,7 @@
 ***
 ## 1. Hosting (1 day)
 
-## 2. New Account Creation, User Login/Logout, Demo User Login (2 days)
+## 2. New User Creation, User Login/Logout, Demo User Login (2 days)
 * Users can sign up, log in, and log out.
 * Demo login available for exploring the site.
 * Certain features require user to be logged in to be displayed 
