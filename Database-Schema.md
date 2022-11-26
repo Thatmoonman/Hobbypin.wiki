@@ -12,4 +12,19 @@
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 
-* indexed on ```js username, unique:true```
+* indexed on ```username, unique:true```
+* indexed on ```session_token, unique:true```
+
+* ```has_many pins```
+* ```has_many liked_pins through pins```
+* ```has_many commented_pins through pins```
+* ```has_many boards```
+* ```has_many likes```
+* ```has_many comments```
+* ```has_many followers```
+* ```has_many follows```
+
+
+
+
+
