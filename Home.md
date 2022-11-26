@@ -3,3 +3,5 @@ Welcome to the Hobbypin wiki!
 *LiveLink*
 
 [MVP-List](https://github.com/Thatmoonman/Hobbypin/wiki/MVP-List)
+
+[Database Schema](https://github.com/Thatmoonman/Hobbypin/wiki/Database-Schema)
