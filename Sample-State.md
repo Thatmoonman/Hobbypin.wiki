@@ -40,15 +40,15 @@
     likes: {
       #: {
         id: ''
-        pinId: ''
         userId: ''
+        pinId: ''
     }
     comments: {
       #: {
         id: ''
         text: ''
         userId: ''
-        pinId: []
+        pinId: ''
     }
   }
 }
