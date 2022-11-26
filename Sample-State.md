@@ -7,6 +7,8 @@
         username:
         pins: [] 
         boards: []
+        followers: []
+        following: []
         comments: []
       }
     }
