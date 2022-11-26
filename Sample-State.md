@@ -5,8 +5,8 @@
       #: {
         id:
         username:
-        pins: [] 
-        boards: []
+        pinsId: [] 
+        boardsId: []
         followers: []
         following: []
         comments: []
@@ -15,18 +15,40 @@
     pins: {
       #: {
         id:
-        title:
-        description:
-        userId:
-        boardId:
+        title: ''
+        description: ''
+        IMGurl: ''
+        userId: ''
+        boardId: ''
+        comments: []
+        likes: []
       }
     }
     boards: {
       #: {
-        id:
-        title:
-        userId:
+        id: ''
+        title: ''
+        userId: ''
         pinsId: []
+    }
+    follows: {
+      #: {
+        id: ''
+        followerId: ''
+        followingId: ''
+    }
+    likes: {
+      #: {
+        id: ''
+        pinId: ''
+        userId: ''
+    }
+    comments: {
+      #: {
+        id: ''
+        text: ''
+        userId: ''
+        pinId: []
     }
   }
 }
