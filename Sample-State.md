@@ -19,7 +19,7 @@
         description: ''
         IMGurl: ''
         userId: ''
-        boardId: ''
+        boardsId: []
         comments: []
         likes: []
       }
