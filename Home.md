@@ -5,3 +5,5 @@ Welcome to the Hobbypin wiki!
 [MVP-List](https://github.com/Thatmoonman/Hobbypin/wiki/MVP-List)
 
 [Database Schema](https://github.com/Thatmoonman/Hobbypin/wiki/Database-Schema)
+
+[Sample State](https://github.com/Thatmoonman/Hobbypin/wiki/Sample-State)
