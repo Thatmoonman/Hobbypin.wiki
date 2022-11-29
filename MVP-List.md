@@ -16,7 +16,7 @@
   * create/view saved boards
 
 ## 4. Pins & Board (4 days)
-* Displays saved pins in randomized order
+* Displays saved pins in randomized order on their respective board
 * Pins display images and categories
 * If logged in as owner:
   * Can update board by creating/adding/removing pins
@@ -25,27 +25,26 @@
   *Allows for interaction with that image 
     * download
     * copy
-    * bonus: like, comment (if logged in)
+    * comment (if logged in)
 * If logged in as owner:
-  * Can add image to an owned board
+  * Can add pin to an owned board
 
 ## 5. Follows (2 days)
 * If logged in as user:
   * Can follow/unfollow other users
   * Can see who user is currently following and who is following user
 
-## 6. README (1 day)
-
-## 7. Likes/Comments (3 days)
-* Can see likes and comments on pictures
+## 6. Comments (2 days)
+* Can see comments on pins
 * If logged in:
-  * Can like/unlike a picture
-  * Can comment/edit owned comment/delete owned comment on any picture 
+  * Can comment/edit owned comment/delete owned comment on any pin 
+
+## 7. README (1 day)
 
 ## BONUS: Notifications (1 day)
 * If logged in as user:
   * displays notifications for updates to followed boards
-  * displays notifications for likes/comments on owned pictures
+  * displays notifications for comments on owned pins
   * displays notifications for follows
   
 
