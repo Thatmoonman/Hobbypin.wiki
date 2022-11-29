@@ -9,3 +9,5 @@ Welcome to the Hobbypin wiki!
 [Sample State](https://github.com/Thatmoonman/Hobbypin/wiki/Sample-State)
 
 [Backend Routes](https://github.com/Thatmoonman/Hobbypin/wiki/Backend-Routes)
+
+[Frontend Routes](https://github.com/Thatmoonman/Hobbypin/wiki/Frontend-Routes)
