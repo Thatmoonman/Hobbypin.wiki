@@ -33,14 +33,15 @@
 | title           | string        | not null                       |
 | description     | string        |                                |
 | uploader_id     | integer       | not null, foreign key, indexed |
+| board_id        | integer       | not null, foreign key, indexed |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
 * indexed on ```uploader_id, unique:true```
 
 * ```belongs_to uploader```
+* ```belongs_to board```
 
-* ```has_many boards?```
 * ```has_many likes```
 * ```has_many comments```
 
@@ -83,8 +84,8 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | string        | not null, primary key          |
-| liker_id         | integer       | not null, indexed, foreign key |
-| pin_id         | integer       | not null, indexed, foreign key |
+| liker_id        | integer       | not null, indexed, foreign key |
+| pin_id          | integer       | not null, indexed, foreign key |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
