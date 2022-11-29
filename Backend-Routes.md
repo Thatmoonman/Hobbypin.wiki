@@ -30,10 +30,18 @@
 * ```DELETE /api/boards/:id``` - delete relevant board
 
 ### ```comments```
-* ```POST /api/comments``` - create comment
+* ```POST /api/comments``` - create comment on a pin
 * ```DELETE /api/comments/:id``` - delete relevant comment
 
 ### ```likes```
-* ```POST /api/likes``` - like
-* ```DELETE /api/likes/:id``` - unlike
+* ```POST /api/likes``` - like a pin
+* ```DELETE /api/likes/:id``` - unlike relevant pin
+
+### ```follows```
+* ```POST /api/follows``` - follow a user
+* ```DELETE /api/follows/:id``` - unfollow relevant user
+
+Note: comments, likes, and follows do not have ```GET``` requests as they will render through the following views:
+  * comments & likes: ```api/pins/show.json.jbuilder```
+  * follows ```api/users/show.json.jbuilder```
 
