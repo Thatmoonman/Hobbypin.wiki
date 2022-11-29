@@ -17,7 +17,7 @@
     * ```PinsIndexItem```
 
 * ```/users/:userId```
-  * ```ProfileComponent```
+ * ```ProfileComponent```
     * ```BoardsIndex```
       * ```BoardsIndexItem```
 
