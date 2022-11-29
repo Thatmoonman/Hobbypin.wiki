@@ -16,4 +16,6 @@
   * ```ProfileComponent```
     * ```BoardIndex```
       * ```BoardIndexItem```
-* ```/pins/:pinId```
+    * ```PinsIndex```
+      * ```PinsIndexItem```
+
