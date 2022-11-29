@@ -12,3 +12,8 @@
   * ```Sign-Up Form```
 
 ## Logged in as user
+* ```/users/:userId```
+  * ```ProfileComponent```
+    * ```BoardIndex```
+      * ```BoardIndexItem```
+* ```/pins/:pinId```
