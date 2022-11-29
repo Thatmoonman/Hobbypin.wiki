@@ -74,18 +74,6 @@
         followingId: 1,
       }
     },
-    likes: {
-      1: {
-        id: 1,
-        likerId: 2,
-        pinId: 1,
-      },
-      2: {
-        id: 2,
-        likerId: 1,
-        pinId: 2,
-      }
-    },
     comments: {
       1: {
         id: 1,
