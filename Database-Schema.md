@@ -16,10 +16,8 @@
 * indexed on ```session_token, unique:true```
 
 * ```has_many pins```
-* ```has_many liked_pins through pins```
 * ```has_many commented_pins through pins```
 * ```has_many boards```
-* ```has_many likes```
 * ```has_many comments```
 * ```has_many followers```
 * ```has_many follows```
@@ -42,7 +40,6 @@
 * ```belongs_to uploader```
 * ```belongs_to board```
 
-* ```has_many likes```
 * ```has_many comments```
 
 ***
@@ -77,23 +74,6 @@
 
 * ```belongs_to follower```
 * ```belongs_to following```
-
-***
-
-# Likes
-| **column name** | **data type** | **details**                    |
-|-----------------|---------------|--------------------------------|
-| id              | string        | not null, primary key          |
-| liker_id        | integer       | not null, indexed, foreign key |
-| pin_id          | integer       | not null, indexed, foreign key |
-| created_at      | datetime      | not null                       |
-| updated_at      | datetime      | not null                       |
-
-* indexed on ```liker_id```
-* indexed on ```pin_id```
-
-* ```belongs_to liker```
-* ```belongs_to pin```
 
 ***
 
