@@ -1,13 +1,11 @@
 # Backend Routes
 
-***
-
 ## HTML
-***
+
 * ```GET /``` - ```StaticPagesController#root```
 
 ## API Endpoints
-***
+
 ### ```users```
 * ```GET /api/users/:id``` - render user information displaying boards and pins
 * ```POST /api/users``` - sign-up user
