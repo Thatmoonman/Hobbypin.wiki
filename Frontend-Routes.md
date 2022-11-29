@@ -3,35 +3,35 @@
 ## Not Logged in as user
 
 * ```/```
-  * ```Splash```
-  * ```Session Form```
-  * ```Sign-Up Form```
+ * ```Splash```
+ * ```Session Form```
+ * ```Sign-Up Form```
 * ```/login```
-  * ```Session Form```
+ * ```Session Form```
 * ```/signup```
-  * ```Sign-Up Form```
+ * ```Sign-Up Form```
 
 ## Logged in as user
 * ```/home```
-  * ```PinsIndex```
-    * ```PinsIndexItem```
+ * ```PinsIndex```
+  * ```PinsIndexItem```
 
 * ```/users/:userId```
  * ```ProfileComponent```
-    * ```BoardsIndex```
-      * ```BoardsIndexItem```
+  * ```BoardsIndex```
+   * ```BoardsIndexItem```
 
 * ```/pins/:pinId```
-  * ```PinsShow```
+ * ```PinsShow```
 * ```/pins/new```
-  * ```New Pin Form```
+ * ```New Pin Form```
 * ```/pins/:pinId/edit```
-  * ```Edit Pin Form```
+ * ```Edit Pin Form```
 
 * ```/boards/:boardId```
-  * ```BoardsShow```
+ * ```BoardsShow```
 * ```/boards/new```
-  * ```New Board Form```
+ * ```New Board Form```
 * ```/boards/:boardId/edit```
-  * ```Edit Board Form```
+ * ```Edit Board Form```
 
