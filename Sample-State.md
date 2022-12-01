@@ -106,6 +106,17 @@
         pinId: 2,
       }
     }
-  }
+  },
+  ui: {
+    loading: true/false,
+    modal: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password"],
+    pinErrors: ["Pin title cannot be blank"],
+    boardErrors: ["Board title cannot be blank"],
+    commentErrors: ["Comment cannot be blank"]
+  },
+  session: { currentUserId: 1 }
 }
 ```
