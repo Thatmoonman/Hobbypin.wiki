@@ -2,7 +2,7 @@
 
 ***
 
-## Users
+## `users`
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
 | id              | integer       | not null, primary key     |
@@ -12,19 +12,19 @@
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 
-* indexed on ```username, unique:true```
-* indexed on ```session_token, unique:true```
+* indexed on `username, unique:true`
+* indexed on `session_token, unique:true`
 
-* ```has_many pins```
-* ```has_many commented_pins through pins```
-* ```has_many boards```
-* ```has_many comments```
-* ```has_many followers```
-* ```has_many follows```
+* `has_many pins`
+* `has_many commented_pins through pins`
+* `has_many boards`
+* `has_many comments`
+* `has_many followers`
+* `has_many follows`
 
 ***
 
-# Pins
+# `pins`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | string        | not null, primary key          |
@@ -35,16 +35,16 @@
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
-* indexed on ```uploader_id, unique:true```
+* indexed on `uploader_id, unique:true`
 
-* ```belongs_to uploader```
-* ```belongs_to board```
+* `belongs_to uploader`
+* `belongs_to board`
 
-* ```has_many comments```
+* `has_many comments`
 
 ***
 
-# Boards
+# `boards`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | string        | not null, primary key          |
@@ -53,14 +53,14 @@
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
-* indexed on ```user_id, unique:true```
+* indexed on `user_id, unique:true`
 
-* ```belongs_to user```
-* ```has_many pins```
+* `belongs_to user`
+* `has_many pins`
 
 ***
 
-# Follows
+# `follows`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | string        | not null, primary key          |
@@ -69,15 +69,15 @@
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
-* indexed on ```follower_id```
-* indexed on ```following_id```
+* indexed on `follower_id`
+* indexed on `following_id`
 
-* ```belongs_to follower```
-* ```belongs_to following```
+* `belongs_to follower`
+* `belongs_to following`
 
 ***
 
-# Comments
+# `comments`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | string        | not null, primary key          |
@@ -87,8 +87,8 @@
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
-* indexed on ```commenter_id```
-* indexed on ```pin_id```
+* indexed on `commenter_id`
+* indexed on `pin_id`
 
-* ```belongs_to commenter```
-* ```belongs_to pin```
+* `belongs_to commenter`
+* `belongs_to pin`
