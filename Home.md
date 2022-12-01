@@ -1,6 +1,8 @@
 Welcome to the Hobbypin wiki!
 
-*LiveLink*
+# Hobbypin Design Documents
+
+* *LiveLink*
 
 * [MVP-List](https://github.com/Thatmoonman/Hobbypin/wiki/MVP-List)
 
