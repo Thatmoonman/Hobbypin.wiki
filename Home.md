@@ -2,12 +2,12 @@ Welcome to the Hobbypin wiki!
 
 *LiveLink*
 
-[MVP-List](https://github.com/Thatmoonman/Hobbypin/wiki/MVP-List)
+* [MVP-List](https://github.com/Thatmoonman/Hobbypin/wiki/MVP-List)
 
-[Database Schema](https://github.com/Thatmoonman/Hobbypin/wiki/Database-Schema)
+* [Database Schema](https://github.com/Thatmoonman/Hobbypin/wiki/Database-Schema)
 
-[Sample State](https://github.com/Thatmoonman/Hobbypin/wiki/Sample-State)
+* [Sample State](https://github.com/Thatmoonman/Hobbypin/wiki/Sample-State)
 
-[Backend Routes](https://github.com/Thatmoonman/Hobbypin/wiki/Backend-Routes)
+* [Backend Routes](https://github.com/Thatmoonman/Hobbypin/wiki/Backend-Routes)
 
-[Frontend Routes](https://github.com/Thatmoonman/Hobbypin/wiki/Frontend-Routes)
+* [Frontend Routes](https://github.com/Thatmoonman/Hobbypin/wiki/Frontend-Routes)
