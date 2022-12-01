@@ -1,5 +1,7 @@
 # MVP List
 ***
+Hobbypin, a Pinterest clone, is an idea visualizer that allows the user to group different pictures with descriptions (called "pins") within  "boards". These "boards" serve as a place to keep all of these "pins" together so they can be viewed any user.
+
 ## 1. Hosting (1 day)
 
 ## 2. New User Creation, User Login/Logout, Demo User Login (2 days)
