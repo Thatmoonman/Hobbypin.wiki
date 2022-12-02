@@ -31,7 +31,6 @@
 | `title`           | string        | not null                       |
 | `description`     | string        |                                |
 | `uploader_id`     | integer       | not null, foreign key, indexed |
-| `pinned_board_id` | integer       | not null, foreign key, indexed |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 
@@ -39,8 +38,8 @@
 
 * `belongs_to uploader`
 
-* `has_many pinned_boards`
 * `has_many comments`
+* `has_many boards through pinned_boards`
 
 ***
 
@@ -56,7 +55,24 @@
 * indexed on `user_id, unique:true`
 
 * `belongs_to user`
-* `has_many pins`
+* `has_many pins through pinned_boards`
+
+***
+
+# `pinned_boards`
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | string        | not null, primary key          |
+| `pin_id`        | integer       | not null, indexed, foreign key |
+| `board_id`      | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
+* indexed_on `pin_id`
+* indexed_on `board_id`
+
+* `belongs_to pin`
+* `belongs_to board`
 
 ***
 
