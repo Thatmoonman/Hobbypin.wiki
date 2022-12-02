@@ -28,7 +28,6 @@
         description: 'A picture of a bird',
         IMGurl: '/',
         uploaderId: 1,
-        boardId: [1],
         comments: [1, 2, 3],
         likes: [2],
       },
@@ -38,7 +37,6 @@
         description: 'A picture of a cat',
         IMGurl: '/',
         uploaderId: 2,
-        boardId: [2],
         comments: [4, 5],
         likes: [1],
       },
@@ -48,7 +46,7 @@
         description: 'A picture of the statue of liberty',
         IMGurl: '/',
         uploaderId: 1,
-        boardId: [1],
+        boardId: [1, 2],
         comments: [],
         likes: [],
       }
@@ -59,12 +57,36 @@
         title: 'John's Board',
         userId: 1,
         pinIds: [1, 3],
-    },
+      },
       2: {
         id: 2,
         title: 'Jane's Board',
         userId: 2,
         pinIds: [2],
+      }
+
+    },
+    pinned_boards: {
+      1: {
+        id: 1,
+        pinId: 1,
+        boardId: 1
+
+      },
+      2: {
+        id: 2
+        pinId: 2
+        boardId: 2
+      },
+      3: {
+        id: 3
+        pinId: 3
+        boardId: 1
+      },
+      4: {
+        id: 4
+        pinId: 3
+        boardId: 2
       }
     },
     follows: {
