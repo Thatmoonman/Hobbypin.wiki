@@ -25,21 +25,21 @@
 ***
 
 # `pins`
-| **column name** | **data type** | **details**                    |
-|-----------------|---------------|--------------------------------|
-| `id`            | string        | not null, primary key          |
-| `title`         | string        | not null                       |
-| `description`   | string        |                                |
-| `uploader_id`   | integer       | not null, foreign key, indexed |
-| `board_id`      | integer       | not null, foreign key, indexed |
-| `created_at`    | datetime      | not null                       |
-| `updated_at`    | datetime      | not null                       |
+| **column name**   | **data type** | **details**                    |
+|-------------------|---------------|--------------------------------|
+| `id`              | string        | not null, primary key          |
+| `title`           | string        | not null                       |
+| `description`     | string        |                                |
+| `uploader_id`     | integer       | not null, foreign key, indexed |
+| `pinned_board_id` | integer       | not null, foreign key, indexed |
+| `created_at`      | datetime      | not null                       |
+| `updated_at`      | datetime      | not null                       |
 
 * indexed on `uploader_id, unique:true`
 
 * `belongs_to uploader`
-* `belongs_to board`
 
+* `has_many pinned_boards`
 * `has_many comments`
 
 ***
