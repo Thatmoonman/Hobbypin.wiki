@@ -2,7 +2,7 @@ Welcome to the Hobbypin wiki!
 
 # Hobbypin Design Documents
 
-* *[LiveLink](https://hobbypin.onrender.com/)*
+* *[Hobbypin](https://hobbypin.onrender.com/)*
 
 * [MVP-List](https://github.com/Thatmoonman/Hobbypin/wiki/MVP-List)
 
