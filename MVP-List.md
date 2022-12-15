@@ -17,36 +17,28 @@ Hobbypin, a Pinterest clone, is an idea visualizer that allows the user to group
   * create/view saved pins
   * create/view saved boards
 
-## 4. Pins & Board (4 days)
-* Displays saved pins in randomized order on their respective board
-* Pins display images and categories
-* If logged in as owner:
-  * Can update board by creating/adding/removing pins
-* When user clicks on Pin:
-  * Enlarges image and displays information about that image
-  *Allows for interaction with that image 
-    * download
-    * copy
-    * comment (if logged in)
-* If logged in as owner:
-  * Can add pin to an owned board
+## 4. Boards (3 days)
+* User can create, view, update, and destroy boards
+* Boards index displays each boards total pins and a cover photo
+* Individual boards display all attached pins and a description
+* Able to add and remove pins from individual boards
 
-## 5. Follows (2 days)
-* If logged in as user:
-  * Can follow/unfollow other users
-  * Can see who user is currently following and who is following user
+## 5. Pins (3 days)
+* User can create, view, update, and destroy pins
+* Pins display an image, title, and description associated with that pin
+* User can view other users' pins and add them to their boards
 
-## 6. Comments (2 days)
-* Can see comments on pins
-* If logged in:
-  * Can comment/edit owned comment/delete owned comment on any pin 
+## 6. Search Bar (2 days)
+* Able to search for users, pins, and boards via username and title respectively
+* Search modal reacts live to what user has typed in search bar
+* Able to limit search by type (ie user, pin, board)
 
 ## 7. README (1 day)
 
-## BONUS: Notifications (1 day)
-* If logged in as user:
-  * displays notifications for updates to followed boards
-  * displays notifications for comments on owned pins
-  * displays notifications for follows
-  
+## BONUS: Comments (2 days)
+* Can see comments on pins
+* If logged in:
+* Can comment/edit owned comment/delete owned comment on any pin 
 
+## Future Bonus:
+* Follows and notifications
