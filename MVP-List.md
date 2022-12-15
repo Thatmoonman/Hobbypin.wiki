@@ -31,7 +31,7 @@ Hobbypin, a Pinterest clone, is an idea visualizer that allows the user to group
 ## 6. Comments (2 days)
 * Can see comments on pins
 * If logged in:
-* Can comment/edit owned comment/delete owned comment on any pin 
+  * Can comment/edit owned comment/delete owned comment on any pin 
 
 ## 7. README (1 day)
 
