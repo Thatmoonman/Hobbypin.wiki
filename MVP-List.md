@@ -28,17 +28,17 @@ Hobbypin, a Pinterest clone, is an idea visualizer that allows the user to group
 * Pins display an image, title, and description associated with that pin
 * User can view other users' pins and add them to their boards
 
-## 6. Search Bar (2 days)
-* Able to search for users, pins, and boards via username and title respectively
-* Search modal reacts live to what user has typed in search bar
-* Able to limit search by type (ie user, pin, board)
-
-## 7. README (1 day)
-
-## BONUS: Comments (2 days)
+## 6. Comments (2 days)
 * Can see comments on pins
 * If logged in:
 * Can comment/edit owned comment/delete owned comment on any pin 
+
+## 7. README (1 day)
+
+## BONUS: Search Bar (2 days)
+* Able to search for users, pins, and boards via username and title respectively
+* Search modal reacts live to what user has typed in search bar
+* Able to limit search by type (ie user, pin, board)
 
 ## Future Bonus:
 * Follows and notifications
